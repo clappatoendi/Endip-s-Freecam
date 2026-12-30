@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "it.endip.freecam.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": ["CameraMixin", "EntityMixin", "KeyboardInputMixin", "MouseHandlerMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
